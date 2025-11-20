@@ -1,0 +1,6 @@
+{
+  "collections": ["sentinel-5p-l2-no2-nrti"],
+  "datetime": "2025-11-10T00:00:00Z/2025-11-12T23:59:59Z",
+  "bbox": [76.9,28.4,77.5,28.9],
+  "limit": 1
+}

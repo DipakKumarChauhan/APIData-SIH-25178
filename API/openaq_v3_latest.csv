@@ -1,0 +1,3 @@
+value,sensorsId,locationsId,datetime.utc,datetime.local,coordinates.latitude,coordinates.longitude
+40.3,13866,13,2018-02-22T04:00:00Z,2018-02-22T09:30:00+05:30,28.744,77.12
+451.0,13864,13,2018-02-22T04:00:00Z,2018-02-22T09:30:00+05:30,28.744,77.12

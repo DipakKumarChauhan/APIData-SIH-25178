@@ -1,0 +1,14 @@
+co
+no
+no2
+nox
+o3
+pm1
+pm10
+pm25
+relativehumidity
+so2
+temperature
+um003
+wind_direction
+wind_speed
